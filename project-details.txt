@@ -1,0 +1,5 @@
+Project Name:Online Shopping
+Project Type:Devops learning
+Repository:Github
+Purpose:Learn CI/CD workflow
+Environment:Devlopement
