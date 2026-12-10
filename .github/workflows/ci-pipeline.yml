@@ -1,20 +1,20 @@
 on:
   push:
     branches:
-      -main
- pull_requests:
-   branches:
-       -main
+      - main
+  pull_request:
+    branches:
+      - main
 
 jobs:
   build:
     runs-on: ubuntu-latest
-  steps:
-    -name:checkout code
-    users:actions/checkout@v4
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
 
-    -name:Display project details
-    run:echo "online shopping application build started"
+      - name: Display project details
+        run: echo "online shopping application build started"
 
-    -name:run build check
-    run:echo build successful"
+      - name: Run build check
+        run: echo "build successful"
